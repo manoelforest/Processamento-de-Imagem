@@ -1,2 +1,2 @@
-# Processamento-de-Imagem
+# PDi SAR
 Processamento de imagens de satélites
